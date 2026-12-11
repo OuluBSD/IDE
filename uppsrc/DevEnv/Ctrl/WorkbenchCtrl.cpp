@@ -63,7 +63,7 @@ void WorkbenchCtrl::OnRunTestFromVfs(const String& path)
 
 	// Infer atom
 	for (const char* prefix : {"autotest", "upptst", "reference", "tutorial", "examples"}) {
-		String p_str = String("/applied-") + prefix + "/";
+		String p_str = String("/staged/") + prefix + "/";
 		int p = norm.Find(p_str);
 		if (p < 0) p = norm.Find(String("/") + prefix + "/");
 		if (p >= 0) {

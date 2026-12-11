@@ -11,4 +11,4 @@ bin/
 *.so
 *.dylib
 .cache/
-applied-patches/
+staged/
